@@ -1,0 +1,5 @@
+*.bat
+*.bz2
+*.dat
+__pycache__/
+.DS_Store
